@@ -70,18 +70,6 @@ The result is that PMs and engineers review a working product, not a picture of 
 - **Docs and tests:** Storybook 10, Vitest, Playwright
 - **Data:** mocked. This is a design prototype; nothing here talks to a real backend.
 
-## Run it
-
-```bash
-git clone https://github.com/zE4uL/6labs-studio.git
-cd 6labs-studio
-npm install
-npm run dev          # the app, http://localhost:5173
-npm run storybook    # the component library, http://localhost:6006
-```
-
-The design-system reference is also inside the app at `#/design-system`.
-
 ## Project structure
 
 ```
